@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Achievements • Smart India Hackathon</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Smart India Hackathon</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="achievements.html" class="nav-link active">Achievements</a>
+      <a href="placements.html" class="nav-link">Placements</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Achievements</h1>
+    <p>
+      Over the years, SIH has nurtured thousands of innovators and hundreds of working prototypes.
+      Below are sample highlights you can customize for your institute/team:
+    </p>
+
+    <div class="grid">
+      <article class="card">
+        <h2>National Winners (Software)</h2>
+        <p><strong>Team ByteForce</strong> — Built an AI-enabled grievance redressal portal that reduced response time by <em>40%</em>.</p>
+        <hr>
+        <p><u>Key Tech:</u> NLP, Vector Search, Cloud Functions</p>
+      </article>
+
+      <article class="card">
+        <h2>Runner-up (Hardware)</h2>
+        <p><strong>Team CircuitBreakers</strong> — Designed a low-cost air-quality monitoring device with <em>LoRaWAN</em> connectivity.</p>
+        <hr>
+        <p><u>Key Tech:</u> ESP32, LoRa, Edge ML</p>
+      </article>
+
+      <article class="card">
+        <h2>Special Mention</h2>
+        <p><strong>Team VisionX</strong> — Computer-vision solution for automated meter reading, piloted by a state utility.</p>
+        <hr>
+        <p><u>Key Tech:</u> OCR, On-device inference</p>
+      </article>
+    </div>
+
+    <h2>Press & Mentions</h2>
+    <p>
+      Featured in campus newsletter and local media for <mark>social impact</mark> solutions in
+      healthcare and public services.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Smart India Hackathon</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

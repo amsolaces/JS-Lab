@@ -1,0 +1,129 @@
+:root {
+    --primary: #1a2a6c;
+    --background: #f7f9fc;
+    --card: #fff;
+    --accent: #f5af19;
+    --text: #222;
+    --border: #e0e6ef;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text);
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 1rem 0;
+}
+
+header {
+    background: var(--primary);
+    color: #fff;
+    padding: 1.5rem 0 1rem 0;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.88;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.card {
+    background: var(--card);
+    padding: 1.2rem 1.6rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(26,42,108,0.06);
+    flex: 1 1 44%;
+    min-width: 340px;
+}
+
+h1, h2 {
+    color: var(--primary);
+    margin-bottom: .8rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+}
+
+th, td {
+    padding: .5rem .7rem;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+input[type="number"] {
+    width: 50px;
+    padding: 0.25em;
+    border: 1px solid var(--primary);
+    border-radius: 4px;
+}
+
+button, .print-btn, .clear-btn {
+    background: var(--accent);
+    color: #222;
+    padding: .5em 1.2em;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-right: .6em;
+    transition: background .2s;
+}
+button:hover, .clear-btn:hover, .print-btn:hover {
+    background: #ffc94d;
+}
+
+.clear-btn {
+    background: #ddd;
+}
+
+.print-btn {
+    background: #1a2a6c;
+    color: #fff;
+}
+
+.bill-summary {
+    background: #f7f8fc;
+    padding: .6em 1em;
+    border-radius: 5px;
+    margin-bottom: .7em;
+}
+
+.grand-total {
+    font-size: 1.15em;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+footer {
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2.5rem;
+}
+
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+    }
+    .card {
+        min-width: 90vw;
+    }
+}

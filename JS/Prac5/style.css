@@ -1,0 +1,61 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f9fc;
+    color: #222;
+    margin: 0;
+}
+header, footer {
+    text-align: center;
+    background: #1a2a6c;
+    color: #fff;
+    padding: 1.2rem 0;
+}
+h1 { margin-bottom: .3em; }
+main {
+    width: 95vw;
+    max-width: 600px;
+    margin: 2rem auto;
+}
+.card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(26,42,108,0.07);
+    padding: 1.5rem 2rem;
+    margin-bottom: 1.5rem;
+}
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+li {
+    padding: .8em 0;
+    border-bottom: 1px solid #e0e6ef;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+button {
+    background: #f5af19;
+    color: #222;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: .5em 1em;
+    margin-left: .7em;
+    transition: background .2s;
+}
+button:hover {
+    background: #ffd76e;
+}
+.grand-total {
+    font-size: 1.25em;
+    font-weight: bold;
+    color: #1a2a6c;
+}
+#clear-cart {
+    margin-top: 1em;
+    background: #eee;
+}
+    

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Placements • Smart India Hackathon</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Smart India Hackathon</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="achievements.html" class="nav-link">Achievements</a>
+      <a href="placements.html" class="nav-link active">Placements</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Placements & Opportunities</h1>
+    <p>
+      Participation in SIH often leads to <strong>internships</strong>, <strong>PoCs</strong>, and
+      <strong>full-time roles</strong> with partner organizations. Below is a sample snapshot you can adapt.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Role</th>
+            <th>CTC (LPA)</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>InnovateTech</td>
+            <td>SDE Intern → SDE-1</td>
+            <td>6.5 → 12.0</td>
+            <td>Offer post successful PoC</td>
+          </tr>
+          <tr>
+            <td>GovData Labs</td>
+            <td>Data Analyst</td>
+            <td>9.0</td>
+            <td>Worked on public dashboards</td>
+          </tr>
+          <tr>
+            <td>HealthSense</td>
+            <td>ML Engineer</td>
+            <td>14.0</td>
+            <td>Edge deployment for hospitals</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Career Tips</h2>
+    <ul class="checklist">
+      <li>Document your project in a clear <code>README.md</code> with setup and demo.</li>
+      <li>Record a short demo video showcasing real data and outcomes.</li>
+      <li>Highlight metrics: latency, accuracy, coverage, cost, users.</li>
+      <li>Open-source parts that don’t reveal private data.</li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Smart India Hackathon</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

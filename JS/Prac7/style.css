@@ -1,0 +1,121 @@
+:root {
+    --primary: #1a2a6c;
+    --background: #f7f9fc;
+    --card: #fff;
+    --accent: #f5af19;
+    --text: #222;
+    --border: #e0e6ef;
+    --hover: #f1f1f1;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text);
+}
+
+header {
+    background: var(--primary);
+    color: #fff;
+    padding: 1.5rem 0 1.2rem 0;
+    text-align: center;
+}
+
+.container {
+    width: 95%;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 1.6rem 0;
+}
+
+.card {
+    background: var(--card);
+    padding: 1.1rem 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(26,42,108,0.06);
+    margin-bottom: 1.25rem;
+}
+
+input[type="text"] {
+    width: 70%;
+    padding: 0.6em;
+    border: 1.5px solid var(--border);
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    margin-right: .6em;
+}
+
+button {
+    background: var(--accent);
+    color: #222;
+    padding: .55em 1.2em;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background .2s;
+}
+button:hover {
+    background: #ffd76e;
+}
+
+ul#todo-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+li.task {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: .7em 0.9em;
+    margin-bottom: .5em;
+    background: var(--hover);
+    border-radius: 6px;
+    transition: background .15s, box-shadow .2s;
+    animation: fadeIn .4s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px);}
+    to   { opacity: 1; transform: translateY(0);}
+}
+
+li.task:hover {
+    box-shadow: 0 2px 6px rgba(26,42,108,0.08);
+    background: #eee;
+}
+
+.task-actions button {
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-size: 1.08em;
+    cursor: pointer;
+    margin-left: .5em;
+    transition: color .13s;
+}
+.task-actions button:hover {
+    color: var(--accent);
+}
+
+.edit-input {
+    width: 70%;
+    padding: 0.4em;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    margin-right: .5em;
+}
+
+footer {
+    background: var(--primary);
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+}

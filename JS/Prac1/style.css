@@ -1,0 +1,123 @@
+/* Formal, Smooth UI/UX Color Palette */
+:root {
+    --primary: #1a2a6c;      /* Navy Blue */
+    --secondary: #ececec;    /* Light Gray */
+    --accent: #f5af19;       /* Gold */
+    --text: #222;
+    --section-bg: #f6f9ff;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--secondary);
+    color: var(--text);
+}
+
+header {
+    background: var(--primary);
+    color: #fff;
+    padding: 1.5rem 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 2rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.section {
+    background: var(--section-bg);
+    margin: 2rem auto;
+    padding: 2rem;
+    max-width: 900px;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(26,42,108,0.07);
+}
+
+h2 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+ul, table {
+    margin: 1rem 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--secondary);
+}
+
+th {
+    background: var(--primary);
+    color: #fff;
+    text-align: left;
+}
+
+blockquote {
+    background: #fffbe8;
+    border-left: 4px solid var(--accent);
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    font-style: italic;
+    color: #5a5a5a;
+}
+
+footer {
+    background: var(--primary);
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+footer a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width:700px) {
+    header .container, .section {
+        flex-direction: column;
+        max-width: 95vw;
+        padding: 1rem;
+    }
+    nav a {
+        margin: 0 1rem;
+        display: block;
+    }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>String Methods & Regex Practical</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>String Methods & Regular Expressions</h1>
+        <p>Enter your text below to process:</p>
+    </header>
+    <main>
+        <section class="card">
+            <textarea id="input-text" rows="4" placeholder="Type a paragraph or string..."></textarea>
+            <button id="process-btn">Process</button>
+        </section>
+        <section class="card" id="results-section" style="display:none;">
+            <h2>Results</h2>
+            <p><strong>Vowel Count:</strong> <span id="vowel-count"></span></p>
+            <p><strong>Reversed Paragraph:</strong> <span id="reversed-text"></span></p>
+            <p><strong>Email Validation:</strong> <span id="email-status"></span></p>
+        </section>
+    </main>
+    <footer>
+        <small>Developed by Arpan, SIT Nagpur &copy; 2025</small>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
